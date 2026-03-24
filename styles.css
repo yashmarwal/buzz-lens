@@ -1,0 +1,144 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f0f16;
+  --card: #1b1c27;
+  --text: #f4f4f5;
+  --muted: #b3b8c7;
+  --accent: #8c7bff;
+  --accent-2: #47d7ac;
+  --border: #2e3247;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: radial-gradient(circle at top right, #1f2234 0, var(--bg) 55%);
+  color: var(--text);
+}
+
+.site-header {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3.4vw, 3rem);
+}
+
+.site-header p {
+  margin-top: 0.6rem;
+  color: var(--muted);
+}
+
+.layout {
+  width: min(1100px, 94vw);
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card {
+  background: linear-gradient(180deg, #22253a 0%, var(--card) 100%);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin-top: 0.8rem;
+  margin-bottom: 0.25rem;
+  color: var(--muted);
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #121520;
+  color: var(--text);
+  padding: 0.75rem;
+}
+
+button {
+  margin-top: 1rem;
+  border: 0;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--accent-2) 100%);
+  color: #0f1118;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.result-block {
+  margin-bottom: 0.8rem;
+}
+
+.result-block p {
+  margin: 0;
+  color: #ecedff;
+}
+
+.grid {
+  display: grid;
+  gap: 0.7rem;
+}
+
+figure {
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #11131f;
+}
+
+figcaption {
+  padding: 0.6rem 0.8rem;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+}
+
+img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  background: #0c0f17;
+}
+
+.status-card {
+  width: min(1100px, 94vw);
+  margin: 1rem auto 2rem;
+}
+
+pre {
+  white-space: pre-wrap;
+  color: #c7cfff;
+  background: #0f111a;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.8rem;
+  min-height: 70px;
+}
